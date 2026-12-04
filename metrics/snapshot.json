@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:14:19.665Z",
+  "generatedAt": "2026-12-04T04:15:28.989Z",
   "repo": "sftgroup/keelcodes",
   "metrics": [
     {
@@ -59,10 +59,10 @@
     {
       "id": "npm.downloads",
       "label": "npm weekly downloads",
-      "value": 565,
+      "value": 514,
       "source": "npm registry API",
       "frequency": "weekly",
-      "display": "565",
+      "display": "514",
       "target": "TBD"
     },
     {
@@ -186,7 +186,7 @@
   "packages": [
     {
       "name": "@keelcodes/adapters",
-      "weeklyDownloads": 17
+      "weeklyDownloads": 16
     },
     {
       "name": "@keelcodes/cli",
@@ -194,31 +194,31 @@
     },
     {
       "name": "@keelcodes/conformance",
-      "weeklyDownloads": 15
+      "weeklyDownloads": 14
     },
     {
       "name": "@keelcodes/manifest",
-      "weeklyDownloads": 7
+      "weeklyDownloads": 6
     },
     {
       "name": "@keelcodes/mcp",
-      "weeklyDownloads": 64
+      "weeklyDownloads": 72
     },
     {
       "name": "@keelcodes/mcp-chain-data",
-      "weeklyDownloads": 47
+      "weeklyDownloads": 36
     },
     {
       "name": "@keelcodes/mcp-market",
-      "weeklyDownloads": 49
+      "weeklyDownloads": 43
     },
     {
       "name": "@keelcodes/mcp-policy",
-      "weeklyDownloads": 18
+      "weeklyDownloads": 13
     },
     {
       "name": "@keelcodes/mcp-quant",
-      "weeklyDownloads": 49
+      "weeklyDownloads": 43
     },
     {
       "name": "@keelcodes/migrate",
@@ -230,11 +230,11 @@
     },
     {
       "name": "@keelcodes/sdk",
-      "weeklyDownloads": 200
+      "weeklyDownloads": 193
     },
     {
       "name": "@keelcodes/self-host",
-      "weeklyDownloads": 13
+      "weeklyDownloads": 9
     },
     {
       "name": "@keelcodes/settlement",
@@ -242,7 +242,7 @@
     },
     {
       "name": "@keelcodes/x402-gate",
-      "weeklyDownloads": 52
+      "weeklyDownloads": 35
     }
   ],
   "chains": [
@@ -312,7 +312,7 @@
     {
       "file": "npm-downloads.svg",
       "label": "npm / week",
-      "value": "565",
+      "value": "514",
       "color": "#007ec6"
     }
   ]
