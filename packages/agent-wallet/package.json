@@ -1,0 +1,46 @@
+{
+  "name": "@keelcodes/agent-wallet",
+  "version": "0.1.1",
+  "description": "Keel agent wallet CLI — L1 EOA (local-only key) + L2 smart account (session key with on-chain limits)",
+  "type": "module",
+  "bin": {
+    "keel-wallet": "dist/cli.js",
+    "agent-wallet": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@keelcodes/sdk": "workspace:*",
+    "qrcode-terminal": "^0.12.0",
+    "viem": "^2.55.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.0"
+  },
+  "keywords": [
+    "keel",
+    "agent",
+    "wallet",
+    "x402",
+    "aa",
+    "session-key",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "Keel"
+}

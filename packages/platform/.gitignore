@@ -1,0 +1,5 @@
+node_modules/
+*.tgz
+# tsc 产物（仅保留 src/ 与 python/）
+*.js
+*.d.ts

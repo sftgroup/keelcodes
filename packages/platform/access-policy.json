@@ -1,0 +1,941 @@
+{
+  "schema": "keel.access-policy/v1",
+  "sources": {
+    "payment": "2.1.3",
+    "wallet": "0.3.1-draft",
+    "data": "0.6.1-draft",
+    "internal": "0.3.0-draft"
+  },
+  "classes": [
+    "public-read",
+    "tenant",
+    "wallet",
+    "service",
+    "internal"
+  ],
+  "moduleDefaults": {
+    "payment": "tenant",
+    "wallet": "tenant",
+    "data": "tenant",
+    "account": "wallet",
+    "internal": "service"
+  },
+  "rules": [
+    {
+      "m": "GET",
+      "p": "/api/ml/health",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/api/rag",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/health",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/health",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/account",
+      "a": "wallet"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/account/apikey",
+      "a": "wallet"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/account/apikey/rotate",
+      "a": "wallet"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/account/apikey/verify",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/account/sweep",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/account/tenants/{tenantId}/hot-wallet/generate",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/billing/balance",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/billing/catalog",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/billing/entitlement",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/billing/usage",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/broadcast/{chain}",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/bundler/{chain}",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/balance",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/bars",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/chains",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/checkpoints",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/docs",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/event-categories",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/event-stats",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/events",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/data/events",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/data/factor-factory",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/factors",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/factors/catalog",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/factors/graph",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/health",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/key",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/lightrag",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/market",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/market-subscription",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/market-subscription/plans",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/my-keys",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/data/payment-callback",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/data/payment-check",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/plans",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/predictions",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/predictions/{model}",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/raw-receipt",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/snapshot-meta",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/snapshots",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/stats",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/stream",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/data/subscribe",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/symbols",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/ticker",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/tickers",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/tokens",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/data/usage",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/data/verify",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/enhanced/{chain}",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/admin/{path}",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/billable/attach",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/billable/resource/{id}/cancel",
+      "a": "service"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/internal/billing/billable/resources",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/commit",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/commit",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/consume",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/grant",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/meter",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/meter",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/reserve",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/reserve",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/settle",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/shadow",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/billing/shadow",
+      "a": "service"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/internal/billing/shadow/status",
+      "a": "service"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/internal/billing/shadow/status",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/collector-admin/{path}",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/data-admin/{path}",
+      "a": "service"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/internal/system/status",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/internal/waas/{path}",
+      "a": "service"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/internal/ws-identity",
+      "a": "internal"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/jsonrpc/{chain}",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/.well-known/x402",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/a2a",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/a2a/settle",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/a2a/{paymentId}/cancel",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/a2a/{paymentId}/settle",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/admin/webhook",
+      "a": "service"
+    },
+    {
+      "m": "PUT",
+      "p": "/v1/payment/admin/webhook",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/admin/webhook/test",
+      "a": "service"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/balance",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/batch",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/batch/cancel",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/batch/settle",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/billable-resources",
+      "a": "service"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/billable-resources",
+      "a": "service"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/capabilities",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/charge",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/credit-packages",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/credits/balance",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/credits/batches",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/credits/catalog",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/credits/consume",
+      "a": "service"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/credits/endpoint-weights",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/credits/grant",
+      "a": "service"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/credits/ledger",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/credits/orders",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/credits/orders/stats",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/credits/orders/{id}",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/credits/orders/{id}/detect",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/credits/orders/{id}/settle",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/credits/orders/{id}/solana-blockhash",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/discovery",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/escrow/balance",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/escrow/charge",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/escrow/info",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/escrow/refund",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/escrow/relayer-status",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/invites",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/invites/{inviteId}/settle",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/llms.txt",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/market/listings",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/market/listings/mine",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/market/services",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/openapi.json",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/orders",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/orders/{paymentId}/status",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/pay",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/period/authorization",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/period/authorizations",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/period/authorizations/{authorizationId}/revoke",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/period/charge",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/settlement/{reference}",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/solana/verify",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/status",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/transfers",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/transfers/{transferId}/confirm",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/verify",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/wallet-assets",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/x402/permit2-approval",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/x402/reconcile",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/x402/settle",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/x402/settle-packs",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/x402/stats",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/payment/x402/supported",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/payment/x402/verify",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/rpc/{chain}",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/status",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/wallet/balance",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/wallet/chain/health",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/chain/rpc/{chain}",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/wallet/mpc/billing-meta",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/mpc/sign-digest",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/mpc/sign-message",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/mpc/sign-typed-data",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/wallet/safe/plans",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/safe/public/diagnose",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/wallet/safe/public/join-links/{token}",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/safe/public/join-links/{token}",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/wallet/safe/public/sign-links/{token}",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/safe/public/sign-links/{token}",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/safe/transactions",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/send",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/session/derive",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/session/estimate",
+      "a": "tenant"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/session/ledger-balance",
+      "a": "public-read"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/wallet/session/plans",
+      "a": "public-read"
+    },
+    {
+      "m": "POST",
+      "p": "/v1/wallet/sign",
+      "a": "tenant"
+    },
+    {
+      "m": "GET",
+      "p": "/v1/ws",
+      "a": "tenant"
+    }
+  ],
+  "prefixes": [
+    {
+      "m": [],
+      "prefix": "/v1/account/auth/",
+      "a": "wallet"
+    },
+    {
+      "m": [],
+      "prefix": "/v1/account/late-deposits",
+      "a": "tenant"
+    },
+    {
+      "m": [],
+      "prefix": "/v1/account/notifications",
+      "a": "wallet"
+    },
+    {
+      "m": [],
+      "prefix": "/v1/account/orders/",
+      "a": "tenant"
+    },
+    {
+      "m": [
+        "GET"
+      ],
+      "prefix": "/v1/account/subscription/plans",
+      "a": "public-read"
+    },
+    {
+      "m": [],
+      "prefix": "/v1/account/sweeps",
+      "a": "tenant"
+    },
+    {
+      "m": [],
+      "prefix": "/v1/account/tenants",
+      "a": "wallet"
+    },
+    {
+      "m": [],
+      "prefix": "/v1/data/factors/",
+      "a": "tenant"
+    },
+    {
+      "m": [],
+      "prefix": "/v1/data/market/",
+      "a": "tenant"
+    },
+    {
+      "m": [],
+      "prefix": "/v1/data/symbols/",
+      "a": "tenant"
+    },
+    {
+      "m": [
+        "GET"
+      ],
+      "prefix": "/v1/payment/discovery/",
+      "a": "public-read"
+    },
+    {
+      "m": [
+        "GET"
+      ],
+      "prefix": "/v1/payment/market/listings/",
+      "a": "public-read"
+    },
+    {
+      "m": [
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "prefix": "/v1/payment/market/listings/",
+      "a": "tenant"
+    },
+    {
+      "m": [],
+      "prefix": "/v1/payment/x402/settle-packs/",
+      "a": "tenant"
+    },
+    {
+      "m": [],
+      "prefix": "/v1/wallet/accounts",
+      "a": "tenant"
+    },
+    {
+      "m": [
+        "GET",
+        "POST"
+      ],
+      "prefix": "/v1/wallet/safe/public/",
+      "a": "public-read"
+    }
+  ]
+}

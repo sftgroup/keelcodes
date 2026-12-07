@@ -1,0 +1,58 @@
+{
+  "name": "@keelcodes/rpc-pool",
+  "version": "0.1.0",
+  "description": "Keel RPC pool: endpoint selection, health, degrade, read cache, broadcast",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./*": {
+      "types": "./dist/*.d.ts",
+      "require": "./dist/*.js",
+      "default": "./dist/*.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "typesVersions": {
+    "*": {
+      "blocks": ["dist/blocks.d.ts"],
+      "broadcast": ["dist/broadcast.d.ts"],
+      "chains": ["dist/chains.d.ts"],
+      "constants": ["dist/constants.d.ts"],
+      "degrade": ["dist/degrade.d.ts"],
+      "errors": ["dist/errors.d.ts"],
+      "failure": ["dist/failure.d.ts"],
+      "health": ["dist/health.d.ts"],
+      "logsRange": ["dist/logsRange.d.ts"],
+      "manager": ["dist/manager.d.ts"],
+      "masking": ["dist/masking.d.ts"],
+      "readCache": ["dist/readCache.d.ts"],
+      "rpm": ["dist/rpm.d.ts"],
+      "selection": ["dist/selection.d.ts"],
+      "snapshot": ["dist/snapshot.d.ts"],
+      "transport": ["dist/transport.d.ts"],
+      "types": ["dist/types.d.ts"]
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "axios": "^1.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.6.0"
+  }
+}

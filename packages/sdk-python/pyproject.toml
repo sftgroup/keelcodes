@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keelcodes"
+version = "1.0.0"
+description = "Keel SDK — unified access to payment / wallet / data / account modules over https://keel.codes"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Keel" }]
+keywords = ["keel", "payment", "wallet", "data", "account", "sdk"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://keel.codes"
+
+[tool.setuptools.packages.find]
+include = ["keelcodes*"]
