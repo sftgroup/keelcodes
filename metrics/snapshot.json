@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:23:01.499Z",
+  "generatedAt": "2026-12-08T14:24:35.669Z",
   "repo": "sftgroup/keelcodes",
   "metrics": [
     {
@@ -32,10 +32,10 @@
     {
       "id": "github.contributors",
       "label": "Contributors",
-      "value": 2,
+      "value": 1,
       "source": "GitHub API · /contributors",
       "frequency": "weekly",
-      "display": "2",
+      "display": "1",
       "target": "TBD"
     },
     {
@@ -59,10 +59,10 @@
     {
       "id": "npm.downloads",
       "label": "npm weekly downloads",
-      "value": 781,
+      "value": 843,
       "source": "npm registry API",
       "frequency": "weekly",
-      "display": "781",
+      "display": "843",
       "target": "TBD"
     },
     {
@@ -186,63 +186,75 @@
   "packages": [
     {
       "name": "@keelcodes/adapters",
-      "weeklyDownloads": 15
-    },
-    {
-      "name": "@keelcodes/cli",
-      "weeklyDownloads": 8
-    },
-    {
-      "name": "@keelcodes/conformance",
-      "weeklyDownloads": 8
-    },
-    {
-      "name": "@keelcodes/manifest",
-      "weeklyDownloads": 8
-    },
-    {
-      "name": "@keelcodes/mcp",
-      "weeklyDownloads": 91
-    },
-    {
-      "name": "@keelcodes/mcp-chain-data",
-      "weeklyDownloads": 43
-    },
-    {
-      "name": "@keelcodes/mcp-market",
-      "weeklyDownloads": 45
-    },
-    {
-      "name": "@keelcodes/mcp-policy",
       "weeklyDownloads": 16
     },
     {
+      "name": "@keelcodes/agent-wallet",
+      "weeklyDownloads": 29
+    },
+    {
+      "name": "@keelcodes/cli",
+      "weeklyDownloads": 10
+    },
+    {
+      "name": "@keelcodes/conformance",
+      "weeklyDownloads": 11
+    },
+    {
+      "name": "@keelcodes/manifest",
+      "weeklyDownloads": 10
+    },
+    {
+      "name": "@keelcodes/mcp",
+      "weeklyDownloads": 88
+    },
+    {
+      "name": "@keelcodes/mcp-chain-data",
+      "weeklyDownloads": 47
+    },
+    {
+      "name": "@keelcodes/mcp-market",
+      "weeklyDownloads": 48
+    },
+    {
+      "name": "@keelcodes/mcp-policy",
+      "weeklyDownloads": 20
+    },
+    {
       "name": "@keelcodes/mcp-quant",
-      "weeklyDownloads": 53
+      "weeklyDownloads": 58
     },
     {
       "name": "@keelcodes/migrate",
       "weeklyDownloads": 9
     },
     {
+      "name": "@keelcodes/platform",
+      "weeklyDownloads": null
+    },
+    {
       "name": "@keelcodes/policy",
-      "weeklyDownloads": 11
+      "weeklyDownloads": 12
+    },
+    {
+      "name": "@keelcodes/rpc-pool",
+      "weeklyDownloads": null
     },
     {
       "name": "@keelcodes/sdk",
-      "weeklyDownloads": 421
+      "weeklyDownloads": 425
     },
     {
       "name": "@keelcodes/self-host",
-      "weeklyDownloads": 10
+      "weeklyDownloads": 13
     },
     {
       "name": "@keelcodes/settlement",
-      "weeklyDownloads": 7
+      "weeklyDownloads": 9
     },
     {
       "name": "@keelcodes/x402-gate",
-      "weeklyDownloads": 36
+      "weeklyDownloads": 38
     }
   ],
   "chains": [
@@ -306,13 +318,13 @@
     {
       "file": "contributors.svg",
       "label": "contributors",
-      "value": "2",
+      "value": "1",
       "color": "#4c1"
     },
     {
       "file": "npm-downloads.svg",
       "label": "npm / week",
-      "value": "781",
+      "value": "843",
       "color": "#007ec6"
     }
   ]
