@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:57:37.178Z",
+  "generatedAt": "2026-12-24T10:20:53.231Z",
   "repo": "sftgroup/keelcodes",
   "metrics": [
     {
@@ -59,10 +59,10 @@
     {
       "id": "npm.downloads",
       "label": "npm weekly downloads",
-      "value": 953,
+      "value": 777,
       "source": "npm registry API",
       "frequency": "weekly",
-      "display": "953",
+      "display": "777",
       "target": "TBD"
     },
     {
@@ -186,11 +186,11 @@
   "packages": [
     {
       "name": "@keelcodes/adapters",
-      "weeklyDownloads": 26
+      "weeklyDownloads": 29
     },
     {
       "name": "@keelcodes/agent-wallet",
-      "weeklyDownloads": 34
+      "weeklyDownloads": 35
     },
     {
       "name": "@keelcodes/cli",
@@ -202,27 +202,27 @@
     },
     {
       "name": "@keelcodes/manifest",
-      "weeklyDownloads": 6
+      "weeklyDownloads": 4
     },
     {
       "name": "@keelcodes/mcp",
-      "weeklyDownloads": 249
+      "weeklyDownloads": 223
     },
     {
       "name": "@keelcodes/mcp-chain-data",
-      "weeklyDownloads": 47
+      "weeklyDownloads": 52
     },
     {
       "name": "@keelcodes/mcp-market",
-      "weeklyDownloads": 38
+      "weeklyDownloads": 49
     },
     {
       "name": "@keelcodes/mcp-policy",
-      "weeklyDownloads": 22
+      "weeklyDownloads": 24
     },
     {
       "name": "@keelcodes/mcp-quant",
-      "weeklyDownloads": 108
+      "weeklyDownloads": 92
     },
     {
       "name": "@keelcodes/migrate",
@@ -234,7 +234,7 @@
     },
     {
       "name": "@keelcodes/policy",
-      "weeklyDownloads": 6
+      "weeklyDownloads": 5
     },
     {
       "name": "@keelcodes/rpc-pool",
@@ -242,19 +242,19 @@
     },
     {
       "name": "@keelcodes/sdk",
-      "weeklyDownloads": 333
+      "weeklyDownloads": 176
     },
     {
       "name": "@keelcodes/self-host",
-      "weeklyDownloads": 17
+      "weeklyDownloads": 19
     },
     {
       "name": "@keelcodes/settlement",
-      "weeklyDownloads": 4
+      "weeklyDownloads": 5
     },
     {
       "name": "@keelcodes/x402-gate",
-      "weeklyDownloads": 42
+      "weeklyDownloads": 43
     }
   ],
   "chains": [
@@ -324,7 +324,7 @@
     {
       "file": "npm-downloads.svg",
       "label": "npm / week",
-      "value": "953",
+      "value": "777",
       "color": "#007ec6"
     }
   ]
